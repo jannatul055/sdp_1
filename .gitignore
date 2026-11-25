@@ -1,0 +1,12 @@
+# Compiled Binaries & Build Artifacts
+*.exe
+*.o
+*.obj
+*.pdb
+*.ilk
+
+# Environment & System files
+.env
+.env.*
+.DS_Store
+Thumbs.db
