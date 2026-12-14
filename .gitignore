@@ -5,6 +5,10 @@
 *.pdb
 *.ilk
 
+# Runtime Databases & Exported Reports
+data/
+reports/
+
 # Environment & System files
 .env
 .env.*
