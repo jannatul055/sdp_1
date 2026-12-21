@@ -17,11 +17,25 @@
       "options": {
         "cwd": "${workspaceFolder}"
       },
+      "problemMatcher": "$gcc"
+    },
+    {
+      "label": "Run in New Window",
+      "type": "shell",
+      "command": "Start-Process",
+      "args": [
+        "cmd.exe",
+        "-ArgumentList",
+        "'/c \"app.exe & pause\"'"
+      ],
+      "dependsOn": "Build main.cpp",
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
       "group": {
         "kind": "build",
         "isDefault": true
-      },
-      "problemMatcher": "$gcc"
+      }
     }
   ]
 }
