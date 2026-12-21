@@ -377,7 +377,7 @@ void patientMenu(string id, string name, int age) {
 
 // --- Doctor Portal (View Reports & Give Advice) ---
 void doctorPortal() {
-    showTitle("DOCTOR LOGIN (ID: doctor | Pass: admin123)");
+    showTitle("DOCTOR LOGIN :");
     string did, dpass;
     cout << "Doctor ID : "; cin >> did;
     cout << "Password  : "; cin >> dpass;
